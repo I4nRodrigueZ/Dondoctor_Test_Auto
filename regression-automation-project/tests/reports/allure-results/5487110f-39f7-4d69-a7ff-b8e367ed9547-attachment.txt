@@ -1,0 +1,99 @@
+[33mWARNING [0m tests.utils.browser_config:browser_config.py:105 Página no cargó completamente: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.54)
+Stacktrace:
+	GetHandleVerifier [0x0x80fea3+66515]
+	GetHandleVerifier [0x0x80fee4+66580]
+	(No symbol) [0x0x5fdc48]
+	(No symbol) [0x0x5dc18d]
+	(No symbol) [0x0x671a4e]
+	(No symbol) [0x0x68c4d9]
+	(No symbol) [0x0x66afc6]
+	(No symbol) [0x0x63c2ca]
+	(No symbol) [0x0x63d154]
+	GetHandleVerifier [0x0xa673d3+2521347]
+	GetHandleVerifier [0x0xa62353+2500739]
+	GetHandleVerifier [0x0x837cf4+229924]
+	GetHandleVerifier [0x0x828258+165768]
+	GetHandleVerifier [0x0x82ed0d+193085]
+	GetHandleVerifier [0x0x8181b8+100072]
+	GetHandleVerifier [0x0x818350+100480]
+	GetHandleVerifier [0x0x80260a+11066]
+	BaseThreadInitThunk [0x0x76035d49+25]
+	RtlInitializeExceptionChain [0x0x77bed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77bed661+561]
+
+[33mWARNING [0m tests.utils.browser_config:browser_config.py:95 Elemento no clickeable: ('xpath', '//*[@id="responsive-menu"]/div[2]/ul/a[2]') - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.54)
+Stacktrace:
+	GetHandleVerifier [0x0x80fea3+66515]
+	GetHandleVerifier [0x0x80fee4+66580]
+	(No symbol) [0x0x5fdc48]
+	(No symbol) [0x0x5dc18d]
+	(No symbol) [0x0x671a4e]
+	(No symbol) [0x0x68c4d9]
+	(No symbol) [0x0x66afc6]
+	(No symbol) [0x0x63c2ca]
+	(No symbol) [0x0x63d154]
+	GetHandleVerifier [0x0xa673d3+2521347]
+	GetHandleVerifier [0x0xa62353+2500739]
+	GetHandleVerifier [0x0x837cf4+229924]
+	GetHandleVerifier [0x0x828258+165768]
+	GetHandleVerifier [0x0x82ed0d+193085]
+	GetHandleVerifier [0x0x8181b8+100072]
+	GetHandleVerifier [0x0x818350+100480]
+	GetHandleVerifier [0x0x80260a+11066]
+	BaseThreadInitThunk [0x0x76035d49+25]
+	RtlInitializeExceptionChain [0x0x77bed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77bed661+561]
+
+[33mWARNING [0m tests.utils.browser_config:browser_config.py:95 Elemento no clickeable: ('xpath', '//*[@id="responsive-menu"]/div[2]/ul/a[2]') - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.54)
+Stacktrace:
+	GetHandleVerifier [0x0x80fea3+66515]
+	GetHandleVerifier [0x0x80fee4+66580]
+	(No symbol) [0x0x5fdc48]
+	(No symbol) [0x0x5dc18d]
+	(No symbol) [0x0x671a4e]
+	(No symbol) [0x0x68c4d9]
+	(No symbol) [0x0x66afc6]
+	(No symbol) [0x0x63c2ca]
+	(No symbol) [0x0x63d154]
+	GetHandleVerifier [0x0xa673d3+2521347]
+	GetHandleVerifier [0x0xa62353+2500739]
+	GetHandleVerifier [0x0x837cf4+229924]
+	GetHandleVerifier [0x0x828258+165768]
+	GetHandleVerifier [0x0x82ed0d+193085]
+	GetHandleVerifier [0x0x8181b8+100072]
+	GetHandleVerifier [0x0x818350+100480]
+	GetHandleVerifier [0x0x80260a+11066]
+	BaseThreadInitThunk [0x0x76035d49+25]
+	RtlInitializeExceptionChain [0x0x77bed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77bed661+561]
+
+[33mWARNING [0m tests.utils.browser_config:browser_config.py:95 Elemento no clickeable: ('xpath', '//*[@id="responsive-menu"]/div[2]/ul/a[2]') - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=141.0.7390.54)
+Stacktrace:
+	GetHandleVerifier [0x0x80fea3+66515]
+	GetHandleVerifier [0x0x80fee4+66580]
+	(No symbol) [0x0x5fdc48]
+	(No symbol) [0x0x5dc18d]
+	(No symbol) [0x0x671a4e]
+	(No symbol) [0x0x68c4d9]
+	(No symbol) [0x0x66afc6]
+	(No symbol) [0x0x63c2ca]
+	(No symbol) [0x0x63d154]
+	GetHandleVerifier [0x0xa673d3+2521347]
+	GetHandleVerifier [0x0xa62353+2500739]
+	GetHandleVerifier [0x0x837cf4+229924]
+	GetHandleVerifier [0x0x828258+165768]
+	GetHandleVerifier [0x0x82ed0d+193085]
+	GetHandleVerifier [0x0x8181b8+100072]
+	GetHandleVerifier [0x0x818350+100480]
+	GetHandleVerifier [0x0x80260a+11066]
+	BaseThreadInitThunk [0x0x76035d49+25]
+	RtlInitializeExceptionChain [0x0x77bed6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77bed661+561]
